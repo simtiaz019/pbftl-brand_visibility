@@ -1,0 +1,11 @@
+path: D:\PBFTL\Development\pbftl-brand_visibility\datasets\mfs
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: bkash
+  1: nagad
+  2: cellfin
+  3: telecash
+  4: upay
+  5: rocket
