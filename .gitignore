@@ -1,0 +1,21 @@
+# Local environments
+/venv
+/.venv
+
+# Local app/state
+/.streamlit
+__pycache__/
+*.pyc
+
+# Datasets and generated outputs
+/datasets/
+/outputs/
+
+# Trained/exported model artifacts
+/models/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.ckpt
